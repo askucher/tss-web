@@ -1,0 +1,4 @@
+project_id = "ancygjitykvszfhtcjtu"
+
+[functions.p2p-relay]
+verify_jwt = false

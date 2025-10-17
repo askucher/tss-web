@@ -1,0 +1,20 @@
+{
+  "name": "tss-socket-server",
+  "version": "1.0.0",
+  "description": "socket-server for multi party signing protocol based on tss-wasm",
+  "main": "websocket-server.js",
+  "scripts": {
+    "start-dev": "node websocket-server-dev.js",
+    "start-prod": "pm2 start websocket-server-prod.js --name tss-wss-server",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "leosunz",
+  "license": "ISC",
+  "devDependencies": {
+    "express": "^5.1.0",
+    "ws": "^8.18.3"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}

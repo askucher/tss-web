@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "esbuild": "^0.25.11",
+    "ethers": "^6.15.0"
+  }, 
+  "scripts":  {
+    "bundle": "npx esbuild tss-sdk.js --bundle --outfile=tss-dist/sdk.bundle.js --format=iife --global-name=TSS_SDK_Bundle --platform=browser --define:process.env.NODE_ENV='production' --minify"
+  }
+}
